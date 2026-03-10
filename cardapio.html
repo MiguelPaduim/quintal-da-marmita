@@ -1,0 +1,293 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link rel="stylesheet" href="stylecardapio.css">
+<link rel="icon" href="img/logo.png">
+<title>Quintal da Marmita - Cardapio</title>
+
+<link rel="stylesheet" href="stylecardapio.css">
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+</head>
+
+<body>
+<script type="text/javascript" src="http://ajax.googleapis.com/ajax/libs/jquery/1.5.2/jquery.min.js"></script>
+<script type="text/javascript">// <![CDATA[
+            $(document).ready(function() {
+            function filterPath(string) {
+            return string
+            .replace(/^\//,'')
+            .replace(/(index|default).[a-zA-Z]{3,4}$/,'')
+            .replace(/\/$/,'');
+            }
+            $('a[href*=#]').each(function() {
+            if ( filterPath(location.pathname) == filterPath(this.pathname)
+&& location.hostname == this.hostname
+&& this.hash.replace(/#/,'') ) {
+            var $targetId = $(this.hash), $targetAnchor = $('[name=' + this.hash.slice(1) +']');
+            var $target = $targetId.length ? $targetId : $targetAnchor.length ? $targetAnchor : false;
+            if ($target) {
+            var targetOffset = $target.offset().top;
+            $(this).click(function() {
+            $('html, body').animate({scrollTop: targetOffset}, 2000); //tempo
+            return false;
+            });
+            }
+            }
+            });
+            });
+            // ]]></script>
+<header>
+
+<div class="logo">
+    <img src="img/logo.png" alt="" class="logo">
+</div>
+
+<nav>
+
+<a href="index.html">Início</a>
+<a class="active">Cardápio</a>
+<a href="#planos">Planos</a>
+<a>Sobre</a>
+<a>Contato</a>
+
+</nav>
+
+<button class="btn-header">
+Peça Agora
+</button>
+
+</header>
+
+
+<section class="hero">
+
+<div class="hero-text">
+
+<h1>
+Nosso <span>Cardápio</span>
+</h1>
+
+<p>
+Escolha seus pratos favoritos e<br>
+mantenha uma alimentação saudável!
+</p>
+
+<div class="hero-buttons">
+
+<button class="btn-red">
+<a href="index.html" class="voltar">Voltar</a></button>
+
+<button class="btn-green">
+Monte sua Marmita
+</button>
+
+</div>
+
+</div>
+
+
+
+</section>  
+
+<section class="menu">
+
+<div class="grid">
+
+
+<div class="card">
+
+<img src="img/frangoGrelhado-removebg-preview.png">
+
+<h3>Frango Grelhado</h3>
+
+<p>A partir de <span>R$ 23,90</span></p>
+
+<button>Peça Já</button>
+
+</div>
+
+
+<div class="card">
+
+<img src="img/tilapia-removebg-preview.png">
+
+<h3>Tilápia Grelhada</h3>
+
+<p>A partir de <span>R$ 26,90</span></p>
+
+<button>Peça Já</button>
+
+</div>
+
+
+<div class="card">
+
+<img src="img/carneLegumes-removebg-preview.png">
+
+<h3>Carne com Legumes</h3>
+
+<p>A partir de <span>R$ 24,90</span></p>
+
+<button>Peça Já</button>
+
+</div>
+
+
+<div class="card">
+
+<img src="img/almondega-removebg-preview.png">
+
+<h3>Almôndegas ao Sugo</h3>
+
+<p>A partir de <span>R$ 22,90</span></p>
+
+<button>Peça Já</button>
+
+</div>
+
+
+<div class="card">
+
+<img src="img/lasanha-removebg-preview.png">
+
+<h3>Lasanha de Berinjela</h3>
+
+<p>A partir de <span>R$ 24,90</span></p>
+
+<button>Peça Já</button>
+
+</div>
+
+
+<div class="card">
+
+<img src="img/strogonofe-removebg-preview.png">
+
+<h3>Estrogonofe de Frango</h3>
+
+<p>A partir de <span>R$ 24,90</span></p>
+
+<button>Peça Já</button>
+
+</div>
+
+
+<div class="card">
+
+<img src="img/macarrao-removebg-preview.png">
+
+<h3>Macarrão com Almôndegas</h3>
+
+<p>A partir de <span>R$ 22,90</span></p>
+
+<button>Peça Já</button>
+
+</div>
+
+<div class="card">
+
+<img src="img/parmesiana-removebg-preview.png">
+
+<h3>Parmesiana</h3>
+
+<p>A partir de <span>R$ 23,90</span></p>
+
+<button>Peça Já</button>
+
+</div>
+
+<div class="card">
+
+<img src="img/feijoada-removebg-preview.png">
+
+<h3>Feijoada</h3>
+
+<p>A partir de <span>R$ 24,90</span></p>
+
+<button>Peça Já</button>
+
+</div>
+
+
+</div>
+
+</section>
+
+<section class="planos" id="planos">
+
+<h2>Planos de Refeições</h2>
+
+<p class="sub">
+Economize com nossos pacotes semanais
+</p>
+
+<div class="planos-container">
+
+<div class="plano">
+
+<h3>Plano Semanal</h3>
+
+<p class="preco">R$ 120,90</p>
+
+<p>5 Marmitas</p>
+
+<span>+ Entrega grátis</span>
+
+<button>Escolher Plano</button>
+
+</div>
+
+
+
+<div class="plano">
+
+<h3>Plano Mensal</h3>
+
+<p class="preco">R$ 450,90</p>
+
+<p>20 Marmitas</p>
+
+<span>+ Entrega grátis</span>
+
+<button>Escolher Plano</button>
+
+</div>
+
+</div>
+
+</section>
+
+
+
+
+<section class="monte">
+
+<div class="monte-text">
+
+<h2>Ver cardápio completo</h2>
+
+<p>
+olhe todo nosso cardápio!
+</p>
+
+<button>Ver cardápio</button>
+
+</div>
+
+</section>
+
+<footer>
+
+<p>
+© 2026 Quintal da Marmita • Todos os direitos reservados
+</p>
+
+</footer>
+
+</body>
+</html>

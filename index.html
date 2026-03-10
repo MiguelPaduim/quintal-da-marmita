@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Quintal da Marmita</title>
+<link rel="stylesheet" href="style.css">
+<link rel="icon" href="img/logo.png">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <script type="text/javascript" src="http://ajax.googleapis.com/ajax/libs/jquery/1.5.2/jquery.min.js"></script>
+<script type="text/javascript">// <![CDATA[
+            $(document).ready(function() {
+            function filterPath(string) {
+            return string
+            .replace(/^\//,'')
+            .replace(/(index|default).[a-zA-Z]{3,4}$/,'')
+            .replace(/\/$/,'');
+            }
+            $('a[href*=#]').each(function() {
+            if ( filterPath(location.pathname) == filterPath(this.pathname)
+&& location.hostname == this.hostname
+&& this.hash.replace(/#/,'') ) {
+            var $targetId = $(this.hash), $targetAnchor = $('[name=' + this.hash.slice(1) +']');
+            var $target = $targetId.length ? $targetId : $targetAnchor.length ? $targetAnchor : false;
+            if ($target) {
+            var targetOffset = $target.offset().top;
+            $(this).click(function() {
+            $('html, body').animate({scrollTop: targetOffset}, 2000); //tempo
+            return false;
+            });
+            }
+            }
+            });
+            });
+            // ]]></script>
+<header>
+
+<div class="logo">
+    <img src="img/logo.png" class="logo">
+</div>
+
+<nav>
+
+<a class="active">Início</a>
+<a href="cardapio.html">Cardápio</a>
+<a href="#planos">Planos</a>
+<a>Sobre</a>
+<a>Contato</a>
+
+</nav>
+
+<button class="btn-header">Peça Agora</button>
+
+</header>
+
+
+
+<section class="hero">
+
+<div class="hero-text">
+
+<h1>
+Da nossa cozinha <br> direto para <span>você.</span><br>
+
+</h1>
+
+<p>
+Receitas caseiras e equilibradas<br>
+para o seu dia a dia!
+</p>
+
+<div class="hero-buttons">
+
+<button class="btn-red"><a href="cardapio.html" class="botao">Ver Cardápio</a></button>
+
+<button class="btn-green">Monte sua Marmita</button>
+
+</div>
+
+</div>
+
+
+
+</section>
+
+
+
+<section class="beneficios">
+
+<div class="beneficio">
+
+<img src="img/veloz.png" class="iconesEmbaixo">
+
+<h3>Entrega Rápida</h3>
+
+<p>Receba na sua casa ou trabalho</p>
+
+</div>
+
+
+<div class="beneficio">
+
+<img src="img/ingredientes.png" class="iconesEmbaixo">
+
+<h3>Ingredientes Frescos</h3>
+
+<p>Sempre alimentos de qualidade</p>
+
+</div>
+
+
+<div class="beneficio">
+
+<img src="img/pedidos.png" class="iconesEmbaixo">
+
+<h3>Pedidos Semanais</h3>
+
+<p>Planos que cabem no seu bolso</p>
+
+</div>
+
+</section>
+
+
+
+<section class="pratos">
+
+<h2>Pratos Mais Populares</h2>
+
+<div class="cards">
+
+<div class="card">
+
+<img src="img/frango-removebg-preview.png">
+
+<h3>Frango Grelhado</h3>
+
+<p>A partir de R$ 23,90</p>
+
+<button>Peça Já</button>
+
+</div>
+
+
+<div class="card">
+
+<img src="img/carneLegumes-removebg-preview.png">
+
+<h3>Carne com Legumes</h3>
+
+<p>A partir de R$ 26,90</p>
+
+<button>Peça Já</button>
+
+</div>
+
+
+<div class="card">
+
+<img src="img/tilapia-removebg-preview.png">
+
+<h3>Tilápia Grelhada</h3>
+
+<p>A partir de R$ 24,90</p>
+
+<button>Peça Já</button>
+
+</div>
+
+</div>
+
+</section>
+
+
+
+
+
+
+
+<section class="planos" id="planos">
+
+<h2>Planos de Refeições</h2>
+
+<p class="sub">
+Economize com nossos pacotes semanais
+</p>
+
+<div class="planos-container">
+
+<div class="plano">
+
+<h3>Plano Semanal</h3>
+
+<p class="preco">R$ 120,90</p>
+
+<p>5 Marmitas</p>
+
+<span>+ Entrega grátis</span>
+
+<button>Escolher Plano</button>
+
+</div>
+
+
+
+<div class="plano">
+
+<h3>Plano Mensal</h3>
+
+<p class="preco">R$ 450,90</p>
+
+<p>20 Marmitas</p>
+
+<span>+ Entrega grátis</span>
+
+<button>Escolher Plano</button>
+
+</div>
+
+</div>
+
+</section>
+
+
+
+<section class="newsletter">
+
+<h3>faça cadastro</h3>
+
+<p>Receba ofertas e novidades</p>
+
+<input type="email" placeholder="Seu e-mail">
+
+<button>Cadastrar</button>
+
+</section>
+
+
+
+<footer>
+
+<p>
+© 2026 Quintal da Marmita • Todos os direitos reservados
+</p>
+
+</footer>
+
+</body>
+</html>

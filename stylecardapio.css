@@ -1,0 +1,285 @@
+
+body{
+margin:0;
+font-family:Poppins;
+background:#f4f0ea;
+}
+
+
+header{
+
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:18px 80px;
+background:white;
+box-shadow:0 2px 10px rgba(0,0,0,0.06);
+
+}
+.logo{
+
+height: 90px;
+
+}
+
+nav a{
+
+margin:0 15px;
+text-decoration:none;
+color:#444;
+font-weight:500;
+
+}
+
+nav a:hover{
+    transition: 0.5s;
+    transform: translateY(-5px);
+    cursor: pointer;
+}
+
+nav .active{
+
+color:#e84c2c;
+
+}
+
+.btn-header{
+
+background:#e53935;
+color:white;
+border:none;
+padding:10px 18px;
+border-radius:8px;
+cursor:pointer;
+font-weight: bold;
+
+}
+
+
+
+
+.hero{
+
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:80px 0;
+background-image:url("img/banner_LE_upscale_prime_x2.jpg");
+background-size:cover;
+background-position: center;
+height: 320px;
+width: 100%;
+
+}
+
+.hero-text h1{
+
+font-size:46px;
+color:white;
+
+}
+
+.hero-text span{
+
+color:#ffffff;
+
+}
+
+.hero-text p{
+
+color:white;
+margin-top:10px;
+
+}
+
+.hero-buttons{
+
+margin-top:20px;
+
+}
+
+.btn-red{
+
+background:#e53935;
+color:white;
+border:none;
+padding:12px 20px;
+border-radius:10px;
+margin-right:10px;
+font-weight: bold;
+
+}
+
+.btn-green{
+
+background:#2e7d32;
+color:white;
+border:none;
+padding:12px 20px;
+border-radius:10px;
+font-weight: bold;
+
+}
+
+.hero-img{
+
+width:420px;
+
+}
+
+
+.voltar{
+    text-decoration: none;
+    color: white;
+}
+
+
+
+
+.menu{
+padding: 90px 0;
+width: 100%;
+
+
+}
+
+.grid{
+display:grid;
+grid-template-columns:repeat(auto-fit, minmax(300px, 400px));
+gap:30px;
+justify-content:center;
+max-width:1300px;
+margin:auto;
+
+}
+
+.card{
+
+background:rgb(255, 255, 255);
+border-radius:20px;
+text-align:center;
+box-shadow: rgba(0, 0, 0, 0.25) 0px 0.0625em 0.0625em, rgba(0, 0, 0, 0.25) 0px 0.125em 0.5em, rgba(255, 255, 255, 0.1) 0px 0px 0px 1px inset;
+justify-content: center;
+align-items: center;
+width:100%;
+max-width:400px;
+height:380px;
+
+
+
+}
+
+.card img{
+
+width:300px;
+border-radius:10px;
+
+}
+
+.card h3{
+
+margin:10px 0;
+
+}
+
+.card span{
+
+color:#e53935;
+font-weight:600;
+
+}
+
+.card button{
+
+margin-top:10px;
+background:#e53935;
+color:white;
+border:none;
+padding:10px 18px;
+border-radius:6px;
+cursor:pointer;
+font-size: 15px;
+font-weight: bold;
+
+}
+
+.planos{
+padding:80px;
+text-align:center;
+
+}
+
+.sub{
+
+color:#666;
+
+}
+
+.planos-container{
+
+display:flex;
+justify-content:center;
+gap:50px;
+margin-top:40px;
+
+}
+
+.plano{
+
+background:white;
+padding:30px;
+border-radius:12px;
+width:240px;
+box-shadow: rgba(0, 0, 0, 0.25) 0px 0.0625em 0.0625em, rgba(0, 0, 0, 0.25) 0px 0.125em 0.5em, rgba(255, 255, 255, 0.1) 0px 0px 0px 1px inset;
+
+}
+
+.preco{
+
+font-size:26px;
+font-weight:700;
+
+}
+
+.plano button{
+
+margin-top:10px;
+background:#e53935;
+color:white;
+border:none;
+padding:10px 18px;
+border-radius:6px;
+
+}
+
+
+.monte{
+
+display:flex;
+align-items:center;
+justify-content: center;
+padding:80px;
+background:#fff;
+
+}
+
+.monte button{
+
+background:#e53935;
+color:white;
+border:none;
+padding:12px 20px;
+border-radius:8px;
+justify-content: center;
+display: flex;
+
+}
+
+footer{
+
+background:#333;
+color:white;
+text-align:center;
+padding:20px;
+
+}
